@@ -69,7 +69,7 @@
     "jest": "^30.5.1",
     "prettier": "^3.8.1",
     "request-light": "^0.8.0",
-    "ts-jest": "^29.4.12",
+    "ts-jest": "^29.4.15",
     "tsx": "^4.23.13",
     "typescript": "^5.7.0",
     "typescript-eslint": "^8.56.1",
